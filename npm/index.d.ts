@@ -25,26 +25,30 @@ declare module '@apiverve/dmarcvalidator' {
 
 
   interface DMARCValidatorData {
-      host:        null | string;
-      dmarcHost:   null | string;
-      hasDmarc:    boolean | null;
-      dmarcRecord: null | string;
-      rua:         Rua;
-      ruf:         Rua;
-      v:           null | string;
-      p:           null | string;
-      sp:          null;
-      pct:         null;
-      adkim:       null;
-      aspf:        null;
-      fo:          null;
-      rf:          null;
-      ri:          null;
-      valid:       boolean | null;
-      issues:      any[];
-      isEnforced:  boolean | null;
-      riskScore:   number | null;
-      riskLevel:   null | string;
+      host:                 null | string;
+      dmarcHost:            null | string;
+      hasDmarc:             boolean | null;
+      dmarcRecord:          null | string;
+      rua:                  Rua;
+      ruf:                  Rua;
+      v:                    null | string;
+      p:                    null | string;
+      sp:                   null;
+      pct:                  null;
+      adkim:                null;
+      aspf:                 null;
+      fo:                   null;
+      rf:                   null;
+      ri:                   null;
+      valid:                boolean | null;
+      issues:               any[];
+      policySource:         null | string;
+      organizationalDomain: null | string;
+      inheritedRecord:      null;
+      effectivePolicy:      null | string;
+      isEnforced:           boolean | null;
+      riskScore:            number | null;
+      riskLevel:            null | string;
   }
   
   interface Rua {
