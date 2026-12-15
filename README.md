@@ -236,6 +236,10 @@ A real response from the DMARC Validator API:
     "ri": null,
     "valid": true,
     "issues": [],
+    "policySource": "domain",
+    "organizationalDomain": "paypal.com",
+    "inheritedRecord": null,
+    "effectivePolicy": "reject",
     "isEnforced": true,
     "riskScore": 5,
     "riskLevel": "low"
