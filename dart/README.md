@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_dmarcvalidator: ^1.2.7
+  apiverve_dmarcvalidator: ^1.2.8
 ```
 
 Then run:
@@ -77,6 +77,10 @@ void main() async {
     "ri": null,
     "valid": true,
     "issues": [],
+    "policySource": "domain",
+    "organizationalDomain": "paypal.com",
+    "inheritedRecord": null,
+    "effectivePolicy": "reject",
     "isEnforced": true,
     "riskScore": 5,
     "riskLevel": "low"

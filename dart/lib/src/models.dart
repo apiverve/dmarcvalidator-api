@@ -73,6 +73,10 @@ class DmarcvalidatorData {
   dynamic ri;
   bool? valid;
   List<dynamic>? issues;
+  String? policySource;
+  String? organizationalDomain;
+  dynamic inheritedRecord;
+  String? effectivePolicy;
   bool? isEnforced;
   num? riskScore;
   String? riskLevel;
@@ -95,6 +99,10 @@ class DmarcvalidatorData {
     this.ri,
     this.valid,
     this.issues,
+    this.policySource,
+    this.organizationalDomain,
+    this.inheritedRecord,
+    this.effectivePolicy,
     this.isEnforced,
     this.riskScore,
     this.riskLevel,
@@ -118,6 +126,10 @@ class DmarcvalidatorData {
       ri: json['ri'],
       valid: json['valid'],
       issues: (json['issues'] as List?)?.cast<dynamic>(),
+      policySource: json['policySource'],
+      organizationalDomain: json['organizationalDomain'],
+      inheritedRecord: json['inheritedRecord'],
+      effectivePolicy: json['effectivePolicy'],
       isEnforced: json['isEnforced'],
       riskScore: json['riskScore'],
       riskLevel: json['riskLevel'],
