@@ -391,6 +391,10 @@ using (var apiClient = new DMARCValidatorAPIClient("[YOUR_API_KEY]"))
     "ri": null,
     "valid": true,
     "issues": [],
+    "policySource": "domain",
+    "organizationalDomain": "paypal.com",
+    "inheritedRecord": null,
+    "effectivePolicy": "reject",
     "isEnforced": true,
     "riskScore": 5,
     "riskLevel": "low"

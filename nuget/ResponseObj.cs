@@ -83,6 +83,18 @@ namespace APIVerve.API.DMARCValidator
         [JsonProperty("issues")]
         public object[] Issues { get; set; }
 
+        [JsonProperty("policySource")]
+        public string PolicySource { get; set; }
+
+        [JsonProperty("organizationalDomain")]
+        public string OrganizationalDomain { get; set; }
+
+        [JsonProperty("inheritedRecord")]
+        public object InheritedRecord { get; set; }
+
+        [JsonProperty("effectivePolicy")]
+        public string EffectivePolicy { get; set; }
+
         [JsonProperty("isEnforced")]
         public bool? IsEnforced { get; set; }
 
