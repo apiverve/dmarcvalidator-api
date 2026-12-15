@@ -4,6 +4,6 @@ require_relative "apiverve_dmarcvalidator/client"
 
 module APIVerve
   module Dmarcvalidator
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end

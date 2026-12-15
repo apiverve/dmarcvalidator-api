@@ -98,6 +98,10 @@ client = APIVerve::Dmarcvalidator::Client.new(
     "ri": null,
     "valid": true,
     "issues": [],
+    "policySource": "domain",
+    "organizationalDomain": "paypal.com",
+    "inheritedRecord": null,
+    "effectivePolicy": "reject",
     "isEnforced": true,
     "riskScore": 5,
     "riskLevel": "low"
